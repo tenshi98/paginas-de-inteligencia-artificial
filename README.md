@@ -253,11 +253,3 @@ Todas las herramientas de esta categoría en [educación](https://queia.es/categ
 | [Collok.io](https://collok.io/) | Plataforma de videoentrevistas asíncronas que automatiza el primer filtro y da voz real al talento. | — |
 
 Todas las herramientas de esta categoría en [recursos humanos](https://queia.es/categorias/rrhh).
-
----
-
-## Colaboración
-
-¿Tienes una herramienta de IA que no está en esta lista? Envíala en [QueIA.es](https://queia.es/paginas-de-inteligencia-artificial) o abre un PR en este repositorio.
-
-Este repositorio se sincroniza periódicamente con el directorio en [QueIA.es](https://queia.es), donde encontrarás la lista completa, actualizada y con buscador.
